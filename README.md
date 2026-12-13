@@ -4,6 +4,7 @@
 
 **바로 열기:** https://sujin-park-user.github.io/diary/
 
+- **앱으로 설치:** 휴대폰에서 위 주소를 열고 "홈 화면에 추가"(iPhone Safari: 공유 → 홈 화면에 추가 / Android Chrome: ⋮ → 앱 설치). 한 번 연 뒤에는 인터넷 없이도 열립니다.
 - 기록은 그 브라우저 안(IndexedDB)에 저장됩니다. 다른 기기로 옮길 때는 메뉴의 "백업 내보내기 / 가져오기"를 쓰세요.
 - 문서: [arch.md](arch.md) (설계), [checklist.md](checklist.md) (개발 체크리스트)
 
