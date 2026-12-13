@@ -1,0 +1,13 @@
+# 설치 파일
+node_modules/
+
+# 빌드 결과 (npm run build / build:file 로 다시 만들 수 있음)
+dist/
+dist-file/
+다이어리.html
+
+# 편집기·도구 설정
+.claude/
+.vscode/
+*.log
+.DS_Store

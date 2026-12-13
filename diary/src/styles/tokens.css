@@ -1,0 +1,32 @@
+:root {
+  /* 바탕 */
+  --desk: #f6f3ef;          /* 노트 바깥 */
+  --paper: #fffefc;         /* 노트 종이 */
+  --line: #d9d3cd;          /* 칸 테두리 */
+  --line-soft: #ebe6e1;     /* 칸 안쪽 가는 줄 */
+  --ink: #4a4542;           /* 글자 */
+  --ink-sub: #9a928c;       /* 흐린 글자 */
+  --ink-label: #6b5f5a;     /* 이름표 글자 */
+
+  /* 포인트 2색 + 형광펜 */
+  --rose: #f4d9d6;          /* 핑크 이름표 띠 */
+  --rose-deep: #c48b84;
+  --sky: #cfe2ee;           /* 하늘색 이름표 띠 */
+  --sky-deep: #6a9bbd;
+  --highlight: #fbeea0;     /* 끝낸 일 형광펜 */
+
+  /* 타임라인 일정 */
+  --repeat-bg: #fdf3cf;  --repeat-bar: #d8b94a;
+  --event-bg: #e1edf5;   --event-bar: #7fa8c4;
+  --todo-bg: #fbe4e1;    --todo-bar: #d99a92;
+
+  --sun: #c48b84;
+  --sat: #6a9bbd;
+  --ring: #b89a6a;          /* 스프링 */
+
+  --radius: 4px;
+  --font-script: 'Dancing Script', cursive;            /* 영어 제목 */
+  --font-hand: 'Nanum Pen Script', cursive;            /* 적어 넣는 글 */
+  --font-body: 'Pretendard Variable', Pretendard, system-ui, -apple-system, sans-serif;
+  --slot-h: 28px;
+}
