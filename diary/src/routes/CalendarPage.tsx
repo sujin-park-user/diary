@@ -1,5 +1,5 @@
-import { useRef, useState } from 'react';
-import { Navigate, useNavigate, useParams } from 'react-router-dom';
+import { useEffect, useRef, useState } from 'react';
+import { Navigate, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { MonthGrid } from '../components/calendar/MonthGrid';
 import { MonthHeader } from '../components/calendar/MonthHeader';
 import { RepeatModal } from '../components/repeat/RepeatModal';
@@ -22,6 +22,8 @@ export function CalendarPage() {
   const { photos, todos } = useMonth(monthKey);
   const [repeatOpen, setRepeatOpen] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
+  const openRepeat = (useLocation().state as { openRepeat?: number } | null)?.openRepeat;
+  useEffect(() => { if (openRepeat) setRepeatOpen(true); }, [openRepeat]);
 
   if (!valid) return <Navigate to="/" replace />;
 

@@ -86,8 +86,14 @@ function DayView({ date }: { date: string }) {
 
       {data && <PhotoStrip date={date} photos={data.photos} />}
 
+      <div className="day-jump" role="tablist" aria-label="바로 가기">
+        {([['sec-timeline', '타임라인'], ['sec-todo', '할 일'], ['sec-diary', '일기']] as const).map(([id, label]) => (
+          <button key={id} onClick={() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })}>{label}</button>
+        ))}
+      </div>
+
       <div className="day-body">
-        <div className="box">
+        <div className="box" id="sec-timeline">
           <div className="band rose">TIMELINE <span className="muted">07:00 – 24:00</span></div>
           <div className="legend">
             <span><i style={{ background: 'var(--repeat-bg)', borderColor: 'var(--repeat-bar)' }} />반복 일정</span>
@@ -109,14 +115,14 @@ function DayView({ date }: { date: string }) {
           />
         </div>
         <div className="side">
-          <div className="box labeled">
+          <div className="box labeled" id="sec-todo">
             <div className="vlabel sky">TO DO</div>
             <div>
               <TodoList items={data?.todos} scope="day" listKey={date} placeholder="오늘 할 일" drag={todoDrag} />
               <p className="hint">할 일을 길게 눌러 타임라인으로 끌면 시간이 정해져요.</p>
             </div>
           </div>
-          {data && <DiaryBox date={date} initial={data.day?.diary ?? ''} />}
+          <div id="sec-diary">{data && <DiaryBox date={date} initial={data.day?.diary ?? ''} />}</div>
         </div>
       </div>
       </div>

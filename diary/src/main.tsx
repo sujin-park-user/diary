@@ -5,6 +5,7 @@ import { requestPersistence } from './db/db';
 import { ToastProvider } from './hooks/useToast';
 import { CalendarPage } from './routes/CalendarPage';
 import { DayPage } from './routes/DayPage';
+import { TabBar } from './components/TabBar';
 import './styles/tokens.css';
 import './styles/app.css';
 
@@ -20,6 +21,7 @@ createRoot(document.getElementById('root')!).render(
           <Route path="/day/:date" element={<DayPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
+        <TabBar />
       </HashRouter>
     </ToastProvider>
   </StrictMode>,
